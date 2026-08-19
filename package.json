@@ -1,0 +1,14 @@
+{
+  "name": "whatsapp-menu-extension",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "WhatsApp Business Cloud API menu ordering scaffold with modifiers, payments, and location capture.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

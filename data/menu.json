@@ -1,0 +1,159 @@
+{
+  "store": {
+    "name": "Cafe Codex",
+    "currency": "INR",
+    "taxPercent": 5
+  },
+  "categories": [
+    {
+      "id": "coffee",
+      "title": "Coffee",
+      "items": [
+        {
+          "id": "latte",
+          "name": "Latte",
+          "description": "Espresso with steamed milk",
+          "price": 18000,
+          "modifierGroups": [
+            {
+              "id": "milk",
+              "label": "Choose milk",
+              "required": true,
+              "options": [
+                {
+                  "id": "regular",
+                  "label": "Regular milk",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "oat",
+                  "label": "Oat milk",
+                  "priceDelta": 4000
+                },
+                {
+                  "id": "almond",
+                  "label": "Almond milk",
+                  "priceDelta": 5000
+                }
+              ]
+            },
+            {
+              "id": "size",
+              "label": "Choose size",
+              "required": true,
+              "options": [
+                {
+                  "id": "regular",
+                  "label": "Regular",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "large",
+                  "label": "Large",
+                  "priceDelta": 5000
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cappuccino",
+          "name": "Cappuccino",
+          "description": "Foamy espresso classic",
+          "price": 17000,
+          "modifierGroups": [
+            {
+              "id": "milk",
+              "label": "Choose milk",
+              "required": true,
+              "options": [
+                {
+                  "id": "regular",
+                  "label": "Regular milk",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "oat",
+                  "label": "Oat milk",
+                  "priceDelta": 4000
+                },
+                {
+                  "id": "soy",
+                  "label": "Soy milk",
+                  "priceDelta": 3000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "title": "Tea",
+      "items": [
+        {
+          "id": "masala_chai",
+          "name": "Masala Chai",
+          "description": "Spiced tea with milk",
+          "price": 9000,
+          "modifierGroups": [
+            {
+              "id": "sweetness",
+              "label": "Sweetness",
+              "required": true,
+              "options": [
+                {
+                  "id": "regular",
+                  "label": "Regular sugar",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "less",
+                  "label": "Less sugar",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "none",
+                  "label": "No sugar",
+                  "priceDelta": 0
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "items": [
+        {
+          "id": "veg_sandwich",
+          "name": "Veg Sandwich",
+          "description": "Toasted sandwich with chutney",
+          "price": 15000,
+          "modifierGroups": [
+            {
+              "id": "bread",
+              "label": "Choose bread",
+              "required": true,
+              "options": [
+                {
+                  "id": "white",
+                  "label": "White bread",
+                  "priceDelta": 0
+                },
+                {
+                  "id": "brown",
+                  "label": "Brown bread",
+                  "priceDelta": 1000
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
